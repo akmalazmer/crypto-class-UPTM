@@ -1,3 +1,7 @@
+#The codes shows how kerberos cna be implemented. 
+#Setup a class as for the kerberos server
+# call it back from Alice to bob
+
 import secrets
 
 class KerberosServer:
@@ -71,3 +75,4 @@ ticket_for_bob = alice.request_service_ticket("Bob")
 
 # Step 5-6: Bob verifies the ticket and grants access
 kerberos_server.verify_service_ticket(ticket_for_bob, "Bob")
+
